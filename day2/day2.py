@@ -1,8 +1,8 @@
 from pathlib import Path
 
-with open(Path(__file__).with_name("p1.txt"), "r") as file:
+with open(Path(__file__).with_name("p2.txt"), "r") as file:
     program = file.read().strip()
-    
+
 track = "roygbv"
 track2 = "rvbgyo"
 
