@@ -1,12 +1,10 @@
-import sys
 import itertools
 from pathlib import Path
 
-sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
-from input_reader import read_input
-exCont = read_input(__file__, "ff")
+with open(Path(__file__).with_name("p2.txt"), "r") as file:
+   program = file.read().strip()
 
-arr = [int(x) for x in exCont.splitlines()]
+arr = [int(x) for x in program.splitlines()]
 arr.sort()
 myDict = {}
 for key, group in itertools.groupby(arr):
